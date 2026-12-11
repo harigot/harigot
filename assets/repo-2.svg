@@ -1,0 +1,14 @@
+<svg width="414" height="120" viewBox="0 0 414 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="413" height="119" rx="6" fill="#262922" stroke="#49483e"/>
+  <text x="20" y="30" fill="#f40060" font-size="15" font-weight="700">react-movie-app-project</text>
+  <text x="20" y="54" fill="#edf0e8" font-size="12.5">A movie catalog app to help me understand some react</text><text x="20" y="72" fill="#edf0e8" font-size="12.5">fundamentals and concepts.</text>
+  <g transform="translate(20, 100)">
+    <circle cx="5" cy="-4" r="5" fill="#663399"/>
+    <text x="15" y="0" fill="#a6a69c" font-size="12">CSS</text>
+    <text x="125" y="0" fill="#de8f01" font-size="12" font-weight="600">★ 1</text>
+    <text x="175" y="0" fill="#a6a69c" font-size="12">⑂ 0</text>
+  </g>
+</svg>

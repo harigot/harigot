@@ -1,0 +1,52 @@
+<svg width="840" height="128" viewBox="0 0 840 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <clipPath id="lang-bar">
+      <rect x="20" y="48" width="800" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="6" fill="#262922" stroke="#49483e"/>
+  <text x="20" y="32" fill="#f40060" font-size="16" font-weight="700">Most Used Languages</text>
+  <g clip-path="url(#lang-bar)">
+    <rect x="20.00" y="48" width="595.30" height="10" fill="#3572A5"/><rect x="615.30" y="48" width="159.56" height="10" fill="#e34c26"/><rect x="774.86" y="48" width="27.83" height="10" fill="#663399"/><rect x="802.69" y="48" width="15.97" height="10" fill="#f1e05a"/><rect x="818.66" y="48" width="1.18" height="10" fill="#384d54"/><rect x="819.84" y="48" width="0.16" height="10" fill="#3B2F63"/>
+  </g>
+  
+            <g transform="translate(20, 84)">
+              <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">Python</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">74.4%</text>
+            </g>
+            
+            <g transform="translate(220, 84)">
+              <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">HTML</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">19.9%</text>
+            </g>
+            
+            <g transform="translate(420, 84)">
+              <circle cx="5" cy="-4" r="5" fill="#663399"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">CSS</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">3.5%</text>
+            </g>
+            
+            <g transform="translate(620, 84)">
+              <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">JavaScript</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">2.0%</text>
+            </g>
+            
+            <g transform="translate(20, 108)">
+              <circle cx="5" cy="-4" r="5" fill="#384d54"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">Dockerfile</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">0.1%</text>
+            </g>
+            
+            <g transform="translate(220, 108)">
+              <circle cx="5" cy="-4" r="5" fill="#3B2F63"/>
+              <text x="16" y="0" fill="#edf0e8" font-size="12.5" font-weight="600">Procfile</text>
+              <text x="190" y="0" text-anchor="end" fill="#a6a69c" font-size="12">0.0%</text>
+            </g>
+            
+</svg>
