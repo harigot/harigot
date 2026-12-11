@@ -2,22 +2,22 @@
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img width="100%" src="assets/stats.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/harigot/harigot/main/assets/stats.svg?v=1" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img width="100%" src="assets/languages.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/harigot/harigot/main/assets/languages.svg?v=1" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/harigot/welcome-to-the-django">
-    <img width="49%" src="assets/repo-1.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/harigot/harigot/main/assets/repo-1.svg?v=1" />
   </a>
   <a href="https://github.com/harigot/react-movie-app-project">
-    <img width="49%" src="assets/repo-2.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/harigot/harigot/main/assets/repo-2.svg?v=1" />
   </a>
 </div>
 
