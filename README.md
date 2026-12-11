@@ -1,31 +1,25 @@
 ### Hi! I am Bruno B. Mello.
 
-<table>
-  <tr>
-    <td width="58%" valign="middle">
-      <a href="https://github.com/harigot">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true&hide_border=true" />
-      </a>
-    </td>
-    <td width="42%" valign="middle">
-      <a href="https://github.com/harigot">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=8&theme=monokai&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/harigot/welcome-to-the-django">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api/pin/?username=harigot&repo=welcome-to-the-django&title_color=f40060&text_color=edf0e8&icon_color=de8f01&bg_color=262922" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/harigot/react-movie-app-project">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api/pin/?username=harigot&repo=react-movie-app-project&title_color=f40060&text_color=edf0e8&icon_color=de8f01&bg_color=262922" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/harigot">
+    <img width="100%" src="assets/stats.svg" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/harigot">
+    <img width="100%" src="assets/languages.svg" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/harigot/welcome-to-the-django">
+    <img width="49%" src="assets/repo-1.svg" />
+  </a>
+  <a href="https://github.com/harigot/react-movie-app-project">
+    <img width="49%" src="assets/repo-2.svg" />
+  </a>
+</div>
 
 ##
 - 🔭 Here are the technologies with which I have some experience so far.
