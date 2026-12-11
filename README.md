@@ -2,8 +2,17 @@
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img height="175" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true" />
-    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=6&theme=monokai" />
+    <img width="52%" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true&line_height=21" />
+    <img width="46%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=8&theme=monokai" />
+  </a>
+</div>
+  
+<div align="center">
+  <a href="https://github.com/harigot/welcome-to-the-django">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=harigot&repo=welcome-to-the-django&title_color=f40060&text_color=edf0e8&icon_color=de8f01&bg_color=262922" />
+  </a>
+  <a href="https://github.com/harigot/react-movie-app-project">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=harigot&repo=react-movie-app-project&title_color=f40060&text_color=edf0e8&icon_color=de8f01&bg_color=262922" />
   </a>
 </div>
 
