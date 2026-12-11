@@ -1,34 +1,40 @@
-<svg width="840" height="124" viewBox="0 0 840 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="128" viewBox="0 0 840 128" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
   </style>
-  <rect x="0.5" y="0.5" width="839" height="123" rx="6" fill="#262922" stroke="#49483e"/>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="6" fill="#262922" stroke="#49483e"/>
   <text x="20" y="32" fill="#f40060" font-size="16" font-weight="700">Bruno B. Mello — GitHub Stats</text>
-  <line x1="20" y1="46" x2="820" y2="46" stroke="#49483e" stroke-width="1"/>
+  <line x1="20" y1="46" x2="695" y2="46" stroke="#49483e" stroke-width="1"/>
   
-            <g transform="translate(20, 62)">
+            <g transform="translate(20, 64)">
               <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">3</text>
               <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Total Stars</text>
             </g>
             
-            <g transform="translate(180, 62)">
-              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">12</text>
-              <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Commits (1y)</text>
+            <g transform="translate(156, 64)">
+              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">243</text>
+              <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Total Commits</text>
             </g>
             
-            <g transform="translate(340, 62)">
+            <g transform="translate(292, 64)">
               <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">57</text>
               <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Total PRs</text>
             </g>
             
-            <g transform="translate(500, 62)">
+            <g transform="translate(428, 64)">
               <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">0</text>
               <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Total Issues</text>
             </g>
             
-            <g transform="translate(660, 62)">
-              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">1</text>
+            <g transform="translate(564, 64)">
+              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">0</text>
               <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Contributed To</text>
             </g>
             
+  <g>
+    <circle cx="768" cy="66" r="34" stroke="#3e3d32" stroke-width="6" fill="none"/>
+    <circle cx="768" cy="66" r="34" stroke="#f40060" stroke-width="6" stroke-linecap="round"
+            stroke-dasharray="52.28 213.63" fill="none" transform="rotate(-90 768 66)"/>
+    <text x="768" y="72" text-anchor="middle" fill="#edf0e8" font-size="18" font-weight="700">C+</text>
+  </g>
 </svg>
