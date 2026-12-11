@@ -2,13 +2,13 @@
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img width="100%" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true" />
+    <img src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true&card_width=830" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=6&theme=monokai" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=6&theme=monokai&card_width=830" />
   </a>
 </div>
 
