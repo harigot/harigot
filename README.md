@@ -2,8 +2,8 @@
 
 <div align="center">
   <a href="https://github.com/harigot">
-    <img width="52%" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true&line_height=21" />
-    <img width="46%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=8&theme=monokai" />
+    <img width="57.5%" src="https://github-stats-extended.vercel.app/api?username=harigot&show_icons=true&theme=monokai&include_all_commits=true&count_private=true" />
+    <img width="41%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harigot&layout=compact&langs_count=6&theme=monokai" />
   </a>
 </div>
   
