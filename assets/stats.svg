@@ -12,7 +12,7 @@
             </g>
             
             <g transform="translate(156, 64)">
-              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">246</text>
+              <text x="0" y="22" fill="#edf0e8" font-size="22" font-weight="700">247</text>
               <text x="0" y="42" fill="#de8f01" font-size="12" font-weight="600">Total Commits</text>
             </g>
             
@@ -34,7 +34,7 @@
   <g>
     <circle cx="768" cy="66" r="34" stroke="#3e3d32" stroke-width="6" fill="none"/>
     <circle cx="768" cy="66" r="34" stroke="#f40060" stroke-width="6" stroke-linecap="round"
-            stroke-dasharray="52.43 213.63" fill="none" transform="rotate(-90 768 66)"/>
+            stroke-dasharray="52.48 213.63" fill="none" transform="rotate(-90 768 66)"/>
     <text x="768" y="72" text-anchor="middle" fill="#edf0e8" font-size="18" font-weight="700">C+</text>
   </g>
 </svg>
