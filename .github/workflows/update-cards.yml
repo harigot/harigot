@@ -33,3 +33,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets/*.svg
           git diff --staged --quiet || (git commit -m "Update profile SVG cards" && git push)
+
+      - name: Commit generated SVGs
+        run: |
+          sed -i "s/\.svg?v=[0-9]*/.svg?v=$(date +%s)/g" README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg README.md
+          git diff --staged --quiet || (git commit -m "Update profile SVG cards" && git push)
